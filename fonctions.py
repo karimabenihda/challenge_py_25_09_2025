@@ -34,6 +34,7 @@ def plus_chere(l):
     return temp
             
 def bonus(l):
+        # luxe=list(map(lambda p: p>1000 ,l))
     for elt in l :
         if elt[1]>1000:
             print(f"le produits {elt[0]} LUXE")
@@ -41,6 +42,21 @@ def bonus(l):
             print(f"le produits {elt[0]}")
 
 
-        # luxe=list(map(lambda p: p>1000 ,l))
-        # print(luxe)
+def ajouter(l):
+    a=input("entrer le nom produit: ")
+    l.append(a)
+    b=input("entrer le prix: ")
+    l.append(b)
 
+def afficher(l):
+    p=input("entrer le nom produit: ")
+    if p==l[0]:
+        print(l[1])
+
+def menu():
+    print(
+        "1.recherche \n"
+        "2.ajouter \n"
+        "3.quitter \n"
+    )
+ 
